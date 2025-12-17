@@ -125,3 +125,5 @@ Signed=aláírva
 SignedOnly=Csak aláírva
 ExpeditionSigned=A szállítmány aláírva
 SignExpedition=Szállítás aláírása
+PropalFrom=Árajánlattevő
+PropalTo=Megrendelő

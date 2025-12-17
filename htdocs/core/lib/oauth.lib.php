@@ -287,7 +287,7 @@ function getSupportedOauth2Array()
 			'urlforapp' => 'OAUTH_GOOGLE_DESC',
 			'name' => 'Google',
 			'urlforcredentials' => 'https://console.developers.google.com/',
-			'availablescopes' => 'userinfo_email,userinfo_profile,openid,email,profile,cloud_print,admin_directory_user,gmail_full,contact,https://www.googleapis.com/auth/contacts,https://www.googleapis.com/auth/calendar',
+			'availablescopes' => 'userinfo_email,userinfo_profile,openid,email,profile,cloud_print,admin_directory_user,gmail_full,contact,https://www.googleapis.com/auth/contacts,https://www.googleapis.com/auth/calendar,https://www.googleapis.com/auth/gmail.send',
 			'returnurl' => '/core/modules/oauth/google_oauthcallback.php'
 		),
 	);
